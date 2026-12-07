@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Elevare Insights | Behavioural Intelligence Infrastructure</title>
+<meta name="description" content="Brands treat owner communities as a marketing cost. Inside them, risk and buying intent surface first. Elevare turns that into intelligence within 24 hours.">
+<meta property="og:title" content="Elevare Insights | Market intelligence that moves first">
+<meta property="og:description" content="Risk hides in owner communities. We see it first, and show you where your next customers are.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elevare-insights.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@200;300;400;600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -128,6 +133,24 @@
     .diagram-wrap{margin-top:20px; max-width:340px;}
   }
 
+
+  /* White paper request */
+  .wp-form{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:8px; max-width:640px;}
+  .wp-form .full{grid-column:1/-1;}
+  @media (max-width:700px){ .wp-form{grid-template-columns:1fr;} }
+  .wp-form label{display:block; font-size:13px; font-weight:600; color:var(--navy-mid); margin-bottom:6px;}
+  .wp-form input[type=text], .wp-form input[type=email], .wp-form textarea{
+    width:100%; font:inherit; font-size:15px; padding:11px 13px; border:1px solid var(--line); border-radius:6px; background:var(--paper); color:var(--ink);
+  }
+  .wp-form textarea{min-height:84px; resize:vertical;}
+  .wp-form input:focus, .wp-form textarea:focus{outline:2px solid var(--teal); outline-offset:1px; border-color:var(--teal);}
+  .wp-form label.wp-consent{display:flex; gap:10px; align-items:flex-start; font-size:13px; font-weight:400; color:var(--muted); line-height:1.5; margin:4px 0 0;}
+  .wp-consent input{margin-top:3px; width:16px; height:16px; accent-color:var(--teal);}
+  .wp-hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden;}
+  .wp-status{font-size:14px; margin-top:4px;}
+  .wp-form button{border:0; cursor:pointer; justify-self:start;}
+  .wp-form button:disabled{opacity:.6; cursor:default;}
+
   /* ---------- Sections ---------- */
   section{padding:110px 0;}
   .section-mist{background:var(--mist);}
@@ -200,9 +223,10 @@
     </svg>
   </div>
   <div class="navlinks">
-    <a href="#method">How it works</a>
-    <a href="#verticals">Where it applies</a>
-    <a href="#bridge">Cross-market</a>
+    <a href="#early-warning">Risk</a>
+    <a href="#intent">Intent</a>
+    <a href="#value">Why it pays</a>
+    <a href="#whitepaper">White paper</a>
     <a href="#contact">Contact</a>
   </div>
   <a class="navcta" href="#contact">Talk to us</a>
@@ -230,11 +254,11 @@
       </svg>
 
       <div style="margin-top:30px;"></div>
-      <h1>Market intelligence<br>that <b>moves first.</b></h1>
-      <p class="lede">The automotive landscape has changed. Conventional intelligence has watched it happen — and no longer reflects reality. So, we built a new category, using proprietary intelligence infrastructure that keeps pace with change — one that uses recognised psychological frameworks to surface demand signals, risk patterns, regulatory shifts and revenue threats in real time, before they impact you.</p>
+      <h1>Brands treat owner communities as marketing spend.<br><b>That's costing them.</b></h1>
+      <p class="lede">We build independent owner communities for car brands entering new markets, and turn what owners say into early warnings and buying signals.</p>
       <div class="btnrow">
         <a class="btn-primary" href="#contact">Talk to us</a>
-        <a class="btn-ghost" href="#method">See how it works ↓</a>
+        <a class="btn-ghost" href="#whitepaper">Request the white paper ↓</a>
       </div>
     </div>
 
@@ -249,52 +273,142 @@
   </div>
 </header>
 
-<section style="padding:70px 0 20px;">
+<section style="padding:80px 0 30px;">
   <div class="wrap">
-    <p class="lede-block" style="font-size:19px; max-width:820px;">Elevare Insights builds and operates community infrastructure for manufacturers entering new markets — independently of the brand itself, which is exactly why what it reveals is real. Individually, what people say and do inside a community looks incidental. Read as a pattern, it's the kind of signal that should already be informing capital decisions, not just marketing ones.</p>
-    <p class="lede-block" style="font-size:16px; max-width:820px; color:var(--muted); margin-top:14px;">Proven in automotive, where it reached near-census coverage of a market segment within months of a brand's launch — surfacing revenue risk months before it reached the balance sheet.</p>
+    <p class="lede-block" style="font-size:19px; max-width:820px;">Inside owner communities, risk and buying intent surface first. Strip out the noise and you know what to fix, who is ready to buy and where to invest, before it reaches you.</p>
+    <p class="lede-block" style="font-size:15px; max-width:820px; color:var(--muted); margin-top:14px;">Proven in automotive: our first community reached most UK owners of a brand's launch model within months.</p>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap two-col">
+    <div>
+      <h2>Brands can't own<br><b>the customer journey.</b></h2>
+    </div>
+    <div>
+      <p class="lede-block">Most new cars now go to fleets and leasing, so the brand often never meets the driver. And even when it does, customers don't talk to a brand the way they talk to each other.</p>
+      <div class="clusters" style="grid-template-columns:1fr; margin-top:28px;">
+        <div class="cluster-card">
+          <span class="count">6 in 10</span>
+          <h3>new UK cars are registered to fleets, not the person driving them*</h3>
+        </div>
+      </div>
+      <p style="font-size:12px; color:var(--muted); margin-top:14px;">*SMMT new car registrations, January to September 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section id="early-warning" class="section-mist">
+  <div class="wrap">
+    <div class="two-col">
+      <div>
+        <h2>Risk<br><b>surfaces here first.</b></h2>
+      </div>
+      <div>
+        <p class="lede-block">Owners take problems to each other before they take them to you. We turn those conversations into evidenced early warnings within 24 hours, before they reach support queues, warranty claims or reviews.</p>
+      </div>
+    </div>
+    <div class="clusters">
+      <div class="cluster-card">
+        <span class="count">2 in 3</span>
+        <h3>customers take problems to peers, not the brand*</h3>
+      </div>
+      <div class="cluster-card">
+        <span class="count">24h</span>
+        <h3>from first owner report to manufacturer brief</h3>
+      </div>
+      <div class="cluster-card">
+        <span class="count">5</span>
+        <h3>markets. One software regression, seen across all of them.</h3>
+      </div>
+    </div>
+    <p style="font-size:12px; color:var(--muted); margin-top:18px;">*Reddit &times; SurveyMonkey, The Hidden B2B Journey, 2026 (n=1,202 US business decision-makers).</p>
+  </div>
+</section>
+
+<section id="intent">
+  <div class="wrap two-col">
+    <div>
+      <h2>So does<br><b>buying intent.</b></h2>
+    </div>
+    <div>
+      <p class="lede-block">Prospects research in the community long before they speak to a dealer. We see who is close to buying, what is holding them back and where they are.</p>
+      <div class="stack">
+        <div class="stack-item">
+          <span class="stack-num">01</span>
+          <div><h3>Who is ready to buy</h3><p>High-intent prospects and their hesitations.</p></div>
+        </div>
+        <div class="stack-item">
+          <span class="stack-num">02</span>
+          <div><h3>Where owners are underserved</h3><p>Lots of owners, long trips to a dealer.</p></div>
+        </div>
+        <div class="stack-item">
+          <span class="stack-num">03</span>
+          <div><h3>Where to open next</h3><p>Network decisions backed by real demand.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="value" class="section-mist">
+  <div class="wrap">
+    <h2>Why it pays.</h2>
+    <div class="clusters">
+      <div class="cluster-card">
+        <h3>Protect the brand</h3>
+        <p style="font-size:15px; color:var(--muted); margin-top:10px;">Fix problems before they become reviews or headlines.</p>
+      </div>
+      <div class="cluster-card">
+        <h3>Cut the cost of late fixes</h3>
+        <p style="font-size:15px; color:var(--muted); margin-top:10px;">Less support load, fewer repeat visits, lower warranty cost.</p>
+      </div>
+      <div class="cluster-card">
+        <h3>Invest where it pays</h3>
+        <p style="font-size:15px; color:var(--muted); margin-top:10px;">Dealers, service and marketing spend where customers are.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="method">
   <div class="wrap two-col">
     <div>
-      <h2>Behavioural science,<br>not a survey.</h2>
+      <h2>Behaviour,<br>not a survey.</h2>
     </div>
     <div>
-      <p class="lede-block">We don't ask what people would say. We read what thousands of real decisions already show — continuously, not on a research cycle — built on recognised behavioural science most intelligence providers don't use, and infrastructure most of them don't have.</p>
+      <p class="lede-block">Surveys ask what people might do. We read what thousands of owners are already doing, every day, using recognised behavioural science.</p>
     </div>
   </div>
 </section>
 
 <section id="verticals" class="section-mist">
   <div class="wrap">
-    <h2>The ecosystems we build work across sectors, brands, and markets, each one sharpening the intelligence for the rest, the same asset compounding as it grows.</h2>
-<p class="lede-block" style="max-width:640px;">Sectors:</p>
-    <div class="clusters">
-      <div class="cluster-card">
-        <span class="count">02</span>
-        <h3>Community &amp; Market</h3>
-      </div>
-      <div class="cluster-card">
-        <span class="count">04</span>
-        <h3>Commercial &amp; Strategic</h3>
-      </div>
-      <div class="cluster-card">
-        <span class="count">06</span>
-        <h3>Regulatory &amp; Financial</h3>
-      </div>
-    </div>
+    <h2>Built once. Works in any market.</h2>
+    <p class="lede-block" style="max-width:640px;">Every brand, country and language we add sharpens the picture for the rest. We read context, not just words.</p>
+
   </div>
 </section>
 
-<section id="bridge">
+<section id="whitepaper">
   <div class="wrap two-col">
     <div>
-      <h2>Context, not just language.</h2>
+      <h2>The hidden cost of treating owner communities<br><b>as marketing spend.</b></h2>
+      <p class="lede-block" style="color:var(--muted); font-size:15px;">Our white paper: why brands can't own the customer journey, how risk and buying intent surface in owner communities first, and what it's worth to catch them early.</p>
     </div>
     <div>
-      <p class="lede-block">Entering an unfamiliar market means navigating more than translation — different buyer psychology, different regulatory expectations, different reasons for hesitation. We translate context as much as language: what a market actually expects, needs, and means — not just what it says.</p>
+      <p class="lede-block">Request a copy and we'll be in touch.</p>
+      <form class="wp-form" id="wpForm" novalidate>
+        <div><label for="wpName">Name</label><input type="text" id="wpName" name="name" autocomplete="name" required maxlength="120"></div>
+        <div><label for="wpEmail">Work email</label><input type="email" id="wpEmail" name="email" autocomplete="email" required maxlength="254"></div>
+        <div><label for="wpCompany">Company</label><input type="text" id="wpCompany" name="company" autocomplete="organization" required maxlength="160"></div>
+        <div><label for="wpRole">Role <span style="font-weight:400; color:var(--muted);">(optional)</span></label><input type="text" id="wpRole" name="role" autocomplete="organization-title" maxlength="120"></div>
+        <div class="full"><label for="wpReason">What are you hoping to learn? <span style="font-weight:400; color:var(--muted);">(optional)</span></label><textarea id="wpReason" name="reason" maxlength="1000"></textarea></div>
+        <div class="wp-hp" aria-hidden="true"><label for="wpWebsite">Website</label><input type="text" id="wpWebsite" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="wp-consent full"><input type="checkbox" id="wpConsent" name="consent" required> <span>I'm happy for Elevare Insights to contact me about this request. We use your details only to respond and delete them after 12 months. See our <a href="/privacy.html">privacy notice</a>.</span></label>
+        <button type="submit" class="btn-primary">Request the white paper</button>
+        <p class="wp-status full" id="wpStatus" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </div>
 </section>
@@ -311,7 +425,7 @@
     <div class="foot-row">
       <div class="foot-mark">ei. elevare</div>
       <div class="foot-legal">
-        © 2026 Elevare Insights Ltd · Registered in England and Wales, No. 16780173 · ICO ZC012981 · 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ
+        © 2026 Elevare Insights Ltd · Registered in England and Wales, No. 16780173 · ICO ZC012981 · 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ · <a href="/privacy.html" style="color:inherit;">Privacy</a>
       </div>
     </div>
   </div>
@@ -361,5 +475,28 @@
   })();
 </script>
 
+
+<script>
+(function(){
+  var f=document.getElementById('wpForm'); if(!f) return;
+  var st=document.getElementById('wpStatus'), btn=f.querySelector('button');
+  var URL_='https://lqohsbaohitfhhbbpisv.supabase.co/functions/v1/whitepaper-request';
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v=function(id){return (document.getElementById(id).value||'').trim();};
+    var body={name:v('wpName'), email:v('wpEmail'), company:v('wpCompany'), role:v('wpRole'), reason:v('wpReason'), website:v('wpWebsite'), consent:document.getElementById('wpConsent').checked};
+    if(!body.name||!body.company||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email)){st.textContent='Please add your name, work email and company.'; st.style.color='#b42318'; return;}
+    if(!body.consent){st.textContent="Please tick the box so we can contact you."; st.style.color='#b42318'; return;}
+    btn.disabled=true; btn.textContent='Sending…'; st.textContent='';
+    fetch(URL_,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(d){return {ok:r.ok,d:d};});})
+      .then(function(x){
+        if(x.ok){f.innerHTML='<p class="lede-block" style="grid-column:1/-1;">Thanks, '+body.name.replace(/[<>&"]/g,'')+'. We\'ve got your request and will be in touch.</p>';}
+        else{st.textContent=x.d.error||'Something went wrong. Please email hello@elevare-insights.com.'; st.style.color='#b42318'; btn.disabled=false; btn.textContent='Request the white paper';}
+      })
+      .catch(function(){st.textContent='Something went wrong. Please email hello@elevare-insights.com.'; st.style.color='#b42318'; btn.disabled=false; btn.textContent='Request the white paper';});
+  });
+})();
+</script>
 </body>
 </html>
