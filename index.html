@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://elevare-insights.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@200;300;400;600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@200;300;400;600&family=Inter:wght@400;500;600;700&family=display=swap" rel="stylesheet">
 <style>
   :root{
     --navy:#0D1F2D;
@@ -22,7 +22,8 @@
     --teal-deep:#0E8F82;
     --orange:#E8450A;
     --paper:#FFFFFF;
-    --mist:#F4F7F8;
+    --mist:#EAF0F1;
+    --canvas:#F6F8F8;
     --line:#E2E8EA;
     --muted:#5B6670;
   }
@@ -31,7 +32,7 @@
   body{
     font-family:'Inter',sans-serif;
     color:var(--ink);
-    background:var(--paper);
+    background:var(--canvas);
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
   }
@@ -78,7 +79,7 @@
     display:grid; grid-template-columns:1.05fr 0.95fr; gap:40px; align-items:center;
   }
   .eyebrow{
-    font-family:'IBM Plex Mono',monospace; font-size:12.5px; letter-spacing:2.6px;
+    font-family:'Inter',sans-serif; font-size:12.5px; letter-spacing:2.6px;
     text-transform:uppercase; color:var(--teal); font-weight:500; margin-bottom:20px;
   }
   .eyebrow.on-white{color:var(--teal-deep);}
@@ -115,7 +116,7 @@
   .sat.t3{fill:#5f8b8a;}
   .diagram-caption{
     position:absolute; bottom:-6px; left:50%; transform:translateX(-50%);
-    font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:1.6px;
+    font-family:'Inter',sans-serif; font-size:11px; letter-spacing:1.6px;
     color:rgba(255,255,255,0.45); text-transform:uppercase; white-space:nowrap;
   }
 
@@ -151,6 +152,47 @@
   .wp-form button{border:0; cursor:pointer; justify-self:start;}
   .wp-form button:disabled{opacity:.6; cursor:default;}
 
+
+  /* Navy band mid-page, echoing the hero */
+  .section-navy{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-light) 60%,#0F2536 100%); color:#fff;}
+  .section-navy h2{color:#fff;}
+  .section-navy h2 b{color:var(--teal); font-weight:inherit;}
+  .section-navy .lede-block{color:rgba(255,255,255,0.8);}
+  .section-navy .cluster-card{background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.10); border-top:2px solid var(--teal);}
+  .section-navy .cluster-card .count{color:var(--teal);}
+  .section-navy .cluster-card h3{color:#fff;}
+  .section-navy .fn{color:rgba(255,255,255,0.5)!important;}
+
+
+  /* ---------- Brand system (shared with the white paper) ---------- */
+  .kicker{display:inline-flex; align-items:center; gap:10px; font-size:12px; letter-spacing:2.5px; text-transform:uppercase; font-weight:600; color:var(--teal-deep); margin-bottom:18px;}
+  .kicker::before{content:""; width:7px; height:7px; background:var(--orange); flex:0 0 7px;}
+  .section-navy .kicker{color:var(--teal);}
+  .statement{padding:96px 0 40px;}
+  .statement .big{font-family:'Raleway',sans-serif; font-weight:300; font-size:clamp(24px,2.7vw,36px); line-height:1.32; color:var(--navy-mid); max-width:1000px; letter-spacing:-0.3px;}
+  .statement .proof{font-size:15px; color:var(--muted); margin-top:22px;}
+  .stat-row{display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--line); margin-top:48px;}
+  .stat-row.one{grid-template-columns:1fr; margin-top:28px;}
+  .stat{padding:24px 28px 0 0;}
+  .stat + .stat{border-left:1px solid var(--line); padding-left:28px;}
+  .stat .num{font-family:'Raleway',sans-serif; font-weight:300; font-size:48px; line-height:1; color:var(--teal-deep); display:block; margin-bottom:12px; letter-spacing:-0.5px;}
+  .stat .lbl{font-size:14.5px; line-height:1.5; color:var(--ink); display:block; max-width:260px;}
+  .section-navy .stat-row{border-color:rgba(255,255,255,0.14);}
+  .section-navy .stat + .stat{border-color:rgba(255,255,255,0.14);}
+  .section-navy .stat .num{color:var(--teal);}
+  .section-navy .stat .lbl{color:rgba(255,255,255,0.85);}
+  @media (max-width:860px){ .stat-row{grid-template-columns:1fr 1fr;} .stat:nth-child(3){border-left:0; padding-left:0;} .stat{padding-bottom:20px;} }
+  .case-cap{font-size:12px; letter-spacing:2.5px; text-transform:uppercase; font-weight:600; color:var(--teal); margin-top:56px;}
+  .case-text{color:rgba(255,255,255,0.8); font-size:16px; max-width:760px; margin-top:10px;}
+  .fn{font-size:12px; color:var(--muted); margin-top:16px;}
+  .section-navy .fn{color:rgba(255,255,255,0.5);}
+  .points{display:grid; grid-template-columns:repeat(3,1fr); gap:32px; margin-top:12px;}
+  @media (max-width:860px){ .points{grid-template-columns:1fr; gap:8px;} }
+  .points div{border-top:1px solid var(--line); padding-top:20px;}
+  .points h3{font-size:17px; font-weight:600; color:var(--navy-mid); margin-bottom:6px;}
+  .points p{font-size:15px; color:var(--muted);}
+  .stack-num{font-family:'Raleway',sans-serif !important; font-size:15px !important; color:var(--orange) !important;}
+
   /* ---------- Sections ---------- */
   section{padding:110px 0;}
   .section-mist{background:var(--mist);}
@@ -168,7 +210,7 @@
     padding:26px 0; border-top:1px solid var(--line);
   }
   .stack-item:last-child{border-bottom:1px solid var(--line);}
-  .stack-num{font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--teal-deep); padding-top:3px;}
+  .stack-num{font-family:'Inter',sans-serif; font-size:13px; color:var(--teal-deep); padding-top:3px;}
   .stack-item h3{font-size:17px; font-weight:600; margin-bottom:6px; color:var(--navy-mid);}
   .stack-item p{font-size:15px; color:var(--muted); max-width:560px;}
 
@@ -180,7 +222,7 @@
     padding:36px 30px 32px;
   }
   .cluster-card .count{
-    font-family:'IBM Plex Mono',monospace; font-size:46px; color:var(--teal-deep); font-weight:500;
+    font-family:'Inter',sans-serif; font-size:46px; color:var(--teal-deep); font-weight:500;
     display:block; margin-bottom:16px; letter-spacing:-1px;
   }
   .cluster-card h3{font-size:16.5px; font-weight:600; color:var(--navy-mid); letter-spacing:-0.1px;}
@@ -194,7 +236,7 @@
   .cta-band h2{color:#fff;}
   .cta-band p{color:rgba(255,255,255,0.78); font-size:17px; max-width:560px; margin:0 auto 34px;}
   .cta-email{
-    font-family:'IBM Plex Mono',monospace; font-size:16px; color:var(--navy);
+    font-family:'Inter',sans-serif; font-size:16px; color:var(--navy);
     background:var(--teal); padding:15px 30px; border-radius:100px; text-decoration:none;
     display:inline-block; font-weight:500; transition:transform .2s;
   }
@@ -273,63 +315,57 @@
   </div>
 </header>
 
-<section style="padding:80px 0 30px;">
+<section class="statement">
   <div class="wrap">
-    <p class="lede-block" style="font-size:19px; max-width:820px;">Inside owner communities, risk and buying intent surface first. Strip out the noise and you know what to fix, who is ready to buy and where to invest, before it reaches you.</p>
-    <p class="lede-block" style="font-size:15px; max-width:820px; color:var(--muted); margin-top:14px;">Proven in automotive: our first community reached most UK owners of a brand's launch model within months.</p>
+    <p class="big">Inside owner communities, risk and buying intent surface first. Strip out the noise and you know what to fix, who is ready to buy and where to invest, before it reaches you.</p>
+    <p class="proof">Proven in automotive: our first community reached most UK owners of a brand's launch model within months.</p>
   </div>
 </section>
 
 <section id="journey">
   <div class="wrap two-col">
     <div>
-      <h2>Brands can't own<br><b>the customer journey.</b></h2>
+      <span class="kicker">The journey</span>
+      <h2>Brands can't own the customer journey.</h2>
     </div>
     <div>
-      <p class="lede-block">Most new cars now go to fleets and leasing, so the brand often never meets the driver. And even when it does, customers don't talk to a brand the way they talk to each other.</p>
-      <div class="clusters" style="grid-template-columns:1fr; margin-top:28px;">
-        <div class="cluster-card">
-          <span class="count">6 in 10</span>
-          <h3>new UK cars are registered to fleets, not the person driving them*</h3>
-        </div>
+      <p class="lede-block">Most new cars now go to fleets and leasing, so the brand often has no direct relationship with the driver. And even when it does, customers don't talk to a brand the way they talk to each other.</p>
+      <div class="stat-row one">
+        <div class="stat"><span class="num">6 in 10</span><span class="lbl">new UK cars are registered to fleets, not the person driving them*</span></div>
       </div>
-      <p style="font-size:12px; color:var(--muted); margin-top:14px;">*SMMT new car registrations, January to September 2026.</p>
+      <p class="fn">*SMMT new car registrations, January to September 2026.</p>
     </div>
   </div>
 </section>
 
-<section id="early-warning" class="section-mist">
+<section id="early-warning" class="section-navy">
   <div class="wrap">
     <div class="two-col">
       <div>
-        <h2>Risk<br><b>surfaces here first.</b></h2>
+        <span class="kicker">Risk</span>
+        <h2>Risk surfaces here first.</h2>
       </div>
       <div>
         <p class="lede-block">Owners take problems to each other before they take them to you. We turn those conversations into evidenced early warnings within 24 hours, before they reach support queues, warranty claims or reviews.</p>
       </div>
     </div>
-    <div class="clusters">
-      <div class="cluster-card">
-        <span class="count">2 in 3</span>
-        <h3>customers take problems to peers, not the brand*</h3>
-      </div>
-      <div class="cluster-card">
-        <span class="count">24h</span>
-        <h3>from first owner report to manufacturer brief</h3>
-      </div>
-      <div class="cluster-card">
-        <span class="count">5</span>
-        <h3>markets. One software regression, seen across all of them.</h3>
-      </div>
+    <p class="case-cap">Case: a software update, December 2026</p>
+    <p class="case-text">Owners in one of our communities reported a driver-assistance warning flashing after an over-the-air update. By the next morning, the manufacturer had a brief.</p>
+    <div class="stat-row">
+      <div class="stat"><span class="num">14</span><span class="lbl">owner reports linked overnight</span></div>
+      <div class="stat"><span class="num">5</span><span class="lbl">European markets affected</span></div>
+      <div class="stat"><span class="num">86%</span><span class="lbl">of reports tied the problem to the update</span></div>
+      <div class="stat"><span class="num">~13h</span><span class="lbl">from first report to manufacturer brief</span></div>
     </div>
-    <p style="font-size:12px; color:var(--muted); margin-top:18px;">*Reddit &times; SurveyMonkey, The Hidden B2B Journey, 2026 (n=1,202 US business decision-makers).</p>
+    <p class="fn">Two in three customers take problems to peers rather than the brand (Reddit &times; SurveyMonkey, The Hidden B2B Journey, 2026; US business buyers).</p>
   </div>
 </section>
 
 <section id="intent">
   <div class="wrap two-col">
     <div>
-      <h2>So does<br><b>buying intent.</b></h2>
+      <span class="kicker">Intent</span>
+      <h2>So does buying intent.</h2>
     </div>
     <div>
       <p class="lede-block">Prospects research in the community long before they speak to a dealer. We see who is close to buying, what is holding them back and where they are.</p>
@@ -353,20 +389,12 @@
 
 <section id="value" class="section-mist">
   <div class="wrap">
+    <span class="kicker">Value</span>
     <h2>Why it pays.</h2>
-    <div class="clusters">
-      <div class="cluster-card">
-        <h3>Protect the brand</h3>
-        <p style="font-size:15px; color:var(--muted); margin-top:10px;">Fix problems before they become reviews or headlines.</p>
-      </div>
-      <div class="cluster-card">
-        <h3>Cut the cost of late fixes</h3>
-        <p style="font-size:15px; color:var(--muted); margin-top:10px;">Less support load, fewer repeat visits, lower warranty cost.</p>
-      </div>
-      <div class="cluster-card">
-        <h3>Invest where it pays</h3>
-        <p style="font-size:15px; color:var(--muted); margin-top:10px;">Dealers, service and marketing spend where customers are.</p>
-      </div>
+    <div class="points">
+      <div><h3>Protect the brand</h3><p>Fix problems before they become reviews or headlines.</p></div>
+      <div><h3>Cut the cost of late fixes</h3><p>Less support load, fewer repeat visits, lower warranty cost.</p></div>
+      <div><h3>Invest where it pays</h3><p>Dealers, service and marketing spend where customers are.</p></div>
     </div>
   </div>
 </section>
@@ -374,7 +402,8 @@
 <section id="method">
   <div class="wrap two-col">
     <div>
-      <h2>Behaviour, not a survey.<br><b>Built once, works anywhere.</b></h2>
+      <span class="kicker">Method</span>
+      <h2>Behaviour, not a survey.</h2>
     </div>
     <div>
       <p class="lede-block">Surveys ask what people might do. We read what thousands of owners are already doing, every day, using recognised behavioural science.</p>
@@ -386,7 +415,8 @@
 <section id="whitepaper" class="section-mist">
   <div class="wrap two-col">
     <div>
-      <h2>The hidden cost of treating owner communities<br><b>as marketing spend.</b></h2>
+      <span class="kicker">White paper</span>
+      <h2>The hidden cost of treating owner communities as marketing spend.</h2>
       <p class="lede-block" style="color:var(--muted); font-size:15px;">Our white paper: why brands can't own the customer journey, how risk and buying intent surface in owner communities first, and what it's worth to catch them early.</p>
     </div>
     <div>
